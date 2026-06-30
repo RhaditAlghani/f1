@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 Racing 2025</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-bar"></span>F1<span class="logo-thin"> RACING</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#drivers">Pembalap</a></li>
+        <li><a href="#teams">Tim</a></li>
+        <li><a href="#schedule">Jadwal</a></li>
+        <li><a href="#stats">Statistik</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="track-line t1"></div>
+      <div class="track-line t2"></div>
+      <div class="track-line t3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Musim 2025 · Formula One World Championship</p>
+      <h1 class="hero-title">
+        KECEPATAN<br />
+        <span class="hero-accent">TANPA BATAS</span>
+      </h1>
+      <p class="hero-sub">Ikuti setiap momen balap F1 — pembalap, tim, jadwal, dan statistik lengkap musim 2025.</p>
+      <div class="hero-cta">
+        <a href="#schedule" class="btn btn-red">Lihat Jadwal Race</a>
+        <a href="#drivers" class="btn btn-ghost">Klasemen Pembalap</a>
+      </div>
+    </div>
+    <div class="hero-flag">
+      <div class="flag-stripe w"></div>
+      <div class="flag-stripe b"></div>
+      <div class="flag-stripe w"></div>
+      <div class="flag-stripe b"></div>
+      <div class="flag-stripe w"></div>
+      <div class="flag-stripe b"></div>
+      <div class="flag-stripe w"></div>
+      <div class="flag-stripe b"></div>
+    </div>
+  </header>
+
+  <!-- ─── LIVE TICKER ─── -->
+  <div class="ticker">
+    <div class="ticker-label">LIVE</div>
+    <div class="ticker-track">
+      <div class="ticker-inner" id="tickerInner">
+        <span>🏎️ Verstappen memimpin klasemen dengan 319 poin</span>
+        <span>🏆 McLaren unggul di klasemen konstruktor</span>
+        <span>🏁 British GP — Silverstone · 6 Juli 2025</span>
+        <span>⚡ Norris fastest lap di Monaco GP</span>
+        <span>📍 Round berikutnya: Belgian GP · Spa-Francorchamps</span>
+        <span>🔴 Ferrari membawa upgrade besar untuk British GP</span>
+        <span>🏎️ Verstappen memimpin klasemen dengan 319 poin</span>
+        <span>🏆 McLaren unggul di klasemen konstruktor</span>
+        <span>🏁 British GP — Silverstone · 6 Juli 2025</span>
+        <span>⚡ Norris fastest lap di Monaco GP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── DRIVERS ─── -->
+  <section class="section" id="drivers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Klasemen 2025</span>
+        <h2 class="section-title">PEMBALAP</h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="top5">Top 5</button>
+        <button class="filter-btn" data-filter="active">Aktif</button>
+      </div>
+
+      <div class="drivers-grid" id="driversGrid"></div>
+    </div>
+  </section>
+
+  <!-- ─── TEAMS ─── -->
+  <section class="section section-dark" id="teams">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Konstruktor 2025</span>
+        <h2 class="section-title">TIM F1</h2>
+      </div>
+      <div class="teams-grid" id="teamsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ─── SCHEDULE ─── -->
+  <section class="section" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Formula 1 · 2025</span>
+        <h2 class="section-title">JADWAL RACE</h2>
+      </div>
+      <div class="schedule-list" id="scheduleList"></div>
+    </div>
+  </section>
+
+  <!-- ─── STATS ─── -->
+  <section class="section section-dark" id="stats">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Musim 2025</span>
+        <h2 class="section-title">STATISTIK</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-block">
+          <div class="stat-num" data-target="24">0</div>
+          <div class="stat-desc">Total Race Musim Ini</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-num" data-target="20">0</div>
+          <div class="stat-desc">Pembalap Aktif</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-num" data-target="10">0</div>
+          <div class="stat-desc">Tim Konstruktor</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-num" data-target="319">0</div>
+          <div class="stat-desc">Poin Pemimpin Klasemen</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-num" data-target="61">0</div>
+          <div class="stat-desc">Kemenangan Verstappen</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-num" data-target="103">0</div>
+          <div class="stat-desc">Kemenangan Hamilton</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo"><span class="logo-bar"></span>F1<span class="logo-thin"> RACING</span></span>
+          <p>Website informatif F1 musim 2025. Dibuat dengan HTML, CSS &amp; JavaScript murni.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#drivers">Pembalap</a></li>
+            <li><a href="#teams">Tim</a></li>
+            <li><a href="#schedule">Jadwal</a></li>
+            <li><a href="#stats">Statistik</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Deploy</h4>
+          <ul>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+            <li><a href="https://vercel.com" target="_blank">Vercel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 F1 Racing Website · Dibuat untuk tugas frontend</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
